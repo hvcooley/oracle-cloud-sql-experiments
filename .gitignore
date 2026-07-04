@@ -6,3 +6,6 @@ oracle_wallet_conneciton/
 
 #ignore .vscode
 .vscode/
+
+#Ignore .DS_Store
+.DS_Store
