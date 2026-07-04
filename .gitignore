@@ -1,0 +1,8 @@
+#Ignore pycache
+__pycache__/
+
+#Ignore oracle_wallet_connection
+oracle_wallet_conneciton/
+
+#ignore .vscode
+.vscode/
