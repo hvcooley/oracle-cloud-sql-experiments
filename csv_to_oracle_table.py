@@ -36,7 +36,10 @@ ORACLE_RESERVED = {
 def sanitize_identifier(name: str, used: set, fallback_prefix: str = "COL") -> str:
     """Turn an arbitrary CSV header into a safe, unique Oracle identifier."""
     ident = str(name).strip().upper()
+    # Replace any character that isn't a valid unquoted Oracle identifier
+    # character (A-Z, 0-9, _, $, #) with an underscore.
     ident = re.sub(r"[^A-Z0-9_$#]", "_", ident)
+    # Collapse consecutive underscores into one, then trim leading/trailing underscores.
     ident = re.sub(r"_+", "_", ident).strip("_")
 
     if not ident or not ident[0].isalpha():
