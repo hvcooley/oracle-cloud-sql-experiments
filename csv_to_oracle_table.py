@@ -292,11 +292,3 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
-
-
-"""
-To-dos: 
-1. Make a flag so that the script will only create the column types, so that I can use a separate .sql script to insert the csv data
-2. Figure out how to insert boolean column types - will require going to oracle DB version 23c
-3. Test a large csv file with ~10k rows
-"""
